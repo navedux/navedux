@@ -8,7 +8,7 @@ Most of my work lives in a few places right now.
 
 [illos.dev](https://illos.dev) is my own thing: animated SVG illustrations for product sites, plus a skill that lets Claude Code, Cursor and Codex pick them, place them, and draw new ones in your style.
 
-- [illos-free-illustrations](https://github.com/navedux/illos-free-illustrations) has 65 free illustrations in four themes (Shader, HUD, Isometric, Interface), light and dark
+- [illos-free-illustrations](https://github.com/navedux/illos-free-illustrations) has more than 100 free illustrations in four styles (Shader, HUD, Isometric, Interface), light and dark
 - [illos-skills](https://github.com/navedux/illos-skills) is the free skill and MCP server
 - Six free landing page templates built on them, in plain HTML, CSS and JS: [Orrery](https://illos-orrery-template.vercel.app), [Tollgate](https://illos-tollgate-template.vercel.app), [Hourline](https://illos-hourline-template.vercel.app), [Kilnworks](https://illos-kilnworks-template.vercel.app), [Sounder](https://illos-sounder-template.vercel.app), [Wardline](https://illos-wardline-template.vercel.app)
 
